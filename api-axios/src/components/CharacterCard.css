@@ -1,0 +1,239 @@
+.character-card,
+.location-card {
+    background-color: rgba(31, 41, 55, 0.95);
+    border: 2px solid #97ce4c;
+    border-radius: 15px;
+    padding: 1.5rem;
+    transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+    overflow: hidden;
+    box-shadow: 0 0 20px rgba(151, 206, 76, 0.2);
+    position: relative;
+}
+
+.character-button {
+    background-color: #00b5cc;
+    color: white;
+    border: none;
+    padding: 0.75rem 1.5rem;
+    border-radius: 8px;
+    cursor: pointer;
+    margin: 0.75rem 0;
+    transition: all 0.3s ease;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    position: relative;
+    overflow: hidden;
+    border: 2px solid transparent;
+}
+
+.character-button:hover {
+    background-color: #97ce4c;
+    transform: translateY(-2px);
+    box-shadow: 0 0 15px rgba(151, 206, 76, 0.4);
+    border-color: rgba(151, 206, 76, 0.5);
+}
+
+.character-list {
+    margin-top: 1rem;
+}
+
+.character-list ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.character-item {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    margin-bottom: 0.75rem;
+    padding: 0.5rem;
+    border-radius: 8px;
+    background-color: rgba(151, 206, 76, 0.1);
+    border: 1px solid rgba(151, 206, 76, 0.2);
+    transition: all 0.3s ease;
+}
+
+.character-item:hover {
+    background-color: rgba(151, 206, 76, 0.15);
+    transform: translateX(5px);
+    border-color: rgba(151, 206, 76, 0.4);
+}
+
+.character-mini-image {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.more-characters {
+    font-size: 0.9rem;
+    color: #888;
+    font-style: italic;
+    margin-top: 0.5rem;
+}
+
+.character-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 0 30px rgba(151, 206, 76, 0.3);
+    border-color: #00b5cc;
+}
+
+.character-card::before {
+    content: '';
+    position: absolute;
+    top: -2px;
+    left: -2px;
+    right: -2px;
+    bottom: -2px;
+    background: linear-gradient(45deg, #97ce4c, #00b5cc);
+    border-radius: 17px;
+    z-index: -1;
+    opacity: 0;
+    transition: opacity 0.4s ease;
+}
+
+.character-card:hover::before {
+    opacity: 1;
+}
+
+.character-card img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 12px;
+    margin-bottom: 1.5rem;
+    transition: all 0.4s ease;
+    border: 3px solid transparent;
+}
+
+.character-card:hover img {
+    transform: scale(1.05) rotate(2deg);
+    border-color: #97ce4c;
+    box-shadow: 0 0 20px rgba(151, 206, 76, 0.3);
+}
+
+.character-card h3 {
+    color: #00b5cc;
+    font-size: 1.5rem;
+    font-weight: 700;
+    margin-bottom: 1rem;
+    text-shadow: 0 0 10px rgba(0, 181, 204, 0.3);
+    letter-spacing: 1px;
+}
+
+.character-card p {
+    color: #97ce4c;
+    font-size: 1rem;
+    margin: 0.5rem 0;
+    text-shadow: 0 0 5px rgba(151, 206, 76, 0.2);
+}
+
+.pokemon-types {
+    display: flex;
+    gap: 0.5rem;
+    margin: 0.5rem 0;
+    flex-wrap: wrap;
+}
+
+.type-badge {
+    padding: 0.25rem 0.75rem;
+    border-radius: 999px;
+    font-size: 0.8rem;
+    font-weight: 600;
+    text-transform: capitalize;
+}
+
+/* Estilos para cada tipo de Pokémon */
+.normal {
+    background-color: #A8A878;
+    color: #fff;
+}
+
+.fire {
+    background-color: #F08030;
+    color: #fff;
+}
+
+.water {
+    background-color: #6890F0;
+    color: #fff;
+}
+
+.grass {
+    background-color: #78C850;
+    color: #fff;
+}
+
+.electric {
+    background-color: #F8D030;
+    color: #000;
+}
+
+.ice {
+    background-color: #98D8D8;
+    color: #000;
+}
+
+.fighting {
+    background-color: #C03028;
+    color: #fff;
+}
+
+.poison {
+    background-color: #A040A0;
+    color: #fff;
+}
+
+.ground {
+    background-color: #E0C068;
+    color: #000;
+}
+
+.flying {
+    background-color: #A890F0;
+    color: #fff;
+}
+
+.psychic {
+    background-color: #F85888;
+    color: #fff;
+}
+
+.bug {
+    background-color: #A8B820;
+    color: #fff;
+}
+
+.rock {
+    background-color: #B8A038;
+    color: #fff;
+}
+
+.ghost {
+    background-color: #705898;
+    color: #fff;
+}
+
+.dark {
+    background-color: #705848;
+    color: #fff;
+}
+
+.dragon {
+    background-color: #7038F8;
+    color: #fff;
+}
+
+.steel {
+    background-color: #B8B8D0;
+    color: #000;
+}
+
+.fairy {
+    background-color: #F0B6BC;
+    color: #000;
+}

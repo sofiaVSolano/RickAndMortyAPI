@@ -1,0 +1,107 @@
+.episode-card {
+    background-color: rgba(31, 41, 55, 0.95);
+    border: 2px solid #00b5cc;
+    border-radius: 15px;
+    padding: 1.5rem;
+    transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+    position: relative;
+    overflow: hidden;
+    box-shadow: 0 0 20px rgba(0, 181, 204, 0.2);
+}
+
+.episode-card::before {
+    content: '';
+    position: absolute;
+    top: -2px;
+    left: -2px;
+    right: -2px;
+    bottom: -2px;
+    background: linear-gradient(135deg, #00b5cc, #97ce4c);
+    border-radius: 17px;
+    z-index: -1;
+    opacity: 0;
+    transition: opacity 0.4s ease;
+}
+
+.episode-card:hover::before {
+    opacity: 1;
+}
+
+.episode-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 0 30px rgba(0, 181, 204, 0.3);
+}
+
+.episode-title {
+    color: #00b5cc;
+    font-size: 1.5rem;
+    font-weight: 700;
+    margin-bottom: 1rem;
+    text-shadow: 0 0 10px rgba(0, 181, 204, 0.3);
+    letter-spacing: 1px;
+}
+
+.episode-info {
+    color: #97ce4c;
+    font-size: 1rem;
+    margin: 0.5rem 0;
+    text-shadow: 0 0 5px rgba(151, 206, 76, 0.2);
+}
+
+.episode-characters {
+    margin-top: 1.5rem;
+}
+
+.episode-characters h4 {
+    color: #00b5cc;
+    font-size: 1.2rem;
+    margin-bottom: 1rem;
+    text-shadow: 0 0 8px rgba(0, 181, 204, 0.2);
+}
+
+.characters-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    margin-top: 1rem;
+}
+
+.character-chip {
+    background-color: rgba(151, 206, 76, 0.1);
+    border: 1px solid rgba(151, 206, 76, 0.3);
+    padding: 0.5rem 1rem;
+    border-radius: 20px;
+    color: #97ce4c;
+    font-size: 0.9rem;
+    transition: all 0.3s ease;
+}
+
+.character-chip:hover {
+    background-color: rgba(151, 206, 76, 0.2);
+    transform: translateY(-2px);
+    box-shadow: 0 0 10px rgba(151, 206, 76, 0.2);
+}
+
+.episode-number {
+    position: absolute;
+    top: 1rem;
+    right: 1rem;
+    background-color: #00b5cc;
+    color: white;
+    padding: 0.5rem 1rem;
+    border-radius: 20px;
+    font-weight: bold;
+    font-size: 0.9rem;
+    box-shadow: 0 0 10px rgba(0, 181, 204, 0.3);
+}
+
+.air-date {
+    display: inline-block;
+    margin-top: 1rem;
+    padding: 0.5rem 1rem;
+    background-color: rgba(0, 181, 204, 0.1);
+    border: 1px solid rgba(0, 181, 204, 0.3);
+    border-radius: 20px;
+    color: #00b5cc;
+    font-size: 0.9rem;
+}
